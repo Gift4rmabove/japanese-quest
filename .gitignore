@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Android packages
+*.apk
+*.aab
+
+# Android signing credentials
+*.jks
+*.keystore
+key.properties
+
+# Environment secrets
+.env
+.env.*
+
+# Logs
+*.log
+
+# Editor settings
+.vscode/
+.idea/
