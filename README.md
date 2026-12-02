@@ -1,5 +1,11 @@
 # Japanese Quest
 
+
+
+<p align="center">
+  <img src="assets/japanese-quest-icon.png" alt="Japanese Quest app icon" width="160">
+</p>
+
 **An offline-first Japanese character learning app for Android.**
 
 Japanese Quest is a mobile learning application designed to help learners practise and improve their understanding of Japanese Hiragana and Katakana through interactive quizzes and character-based learning.
@@ -16,9 +22,30 @@ Developed independently under **PixelHedron**.
 - **Light and dark themes** – Choose the appearance that suits you.
 - **Offline-first experience** – Learning content and progress are stored locally on your device.
 
+
 ## Screenshots
 
-Application screenshots will be added before the initial public release.
+Japanese Quest supports both light and dark themes.
+
+### Light Mode
+
+![Quiz - Light Mode](assets/screenshots/quiz.jpg)
+
+![Japanese Quest - Light Mode 2](assets/screenshots/1000015087.jpg)
+
+![Japanese Quest - Light Mode 3](assets/screenshots/1000015086.jpg)
+
+### Dark Mode
+
+![Japanese Quest - Dark Mode](assets/screenshots/1000015081.jpg)
+
+![Japanese Quest - Dark Mode 2](assets/screenshots/1000015082.jpg)
+
+![Japanese Quest - Dark Mode 3](assets/screenshots/1000015084.jpg)
+
+![Japanese Quest - Dark Mode 4](assets/screenshots/progress.jpg)
+
+![Japanese Quest - Dark Mode 5](assets/screenshots/additional-feature.jpg)
 
 ## Technology
 
@@ -46,6 +73,6 @@ PixelHedron is an independent software development brand focused on building pra
 
 ## Copyright
 
-Copyright © 2026 PixelHedron. All rights reserved.
+Copyright © 2026 Ntsikelelo Ngwane. All rights reserved.
 
 Japanese Quest is proprietary software. This repository is a public portfolio and product showcase. It does not contain the application's source code or grant permission to reproduce, modify, redistribute, or commercially exploit the application.
